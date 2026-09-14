@@ -1,0 +1,247 @@
+[
+
+  
+
+  {
+      "question": "What is the minimum allowed password length?",
+      "golden_answer": "14 characters.",
+      "expected_evidence": [
+          "Passwords must contain at least 14 characters."
+      ]
+  },
+
+  {
+      "question": "Can passwords be reused across corporate systems?",
+      "golden_answer": "No.",
+      "expected_evidence": [
+          "Passwords must not be reused across corporate systems."
+      ]
+  },
+
+  {
+      "question": "After how many failed login attempts is an account locked?",
+      "golden_answer": "After 5 consecutive failed login attempts.",
+      "expected_evidence": [
+          "A user account is locked after 5 consecutive failed login attempts."
+      ]
+  },
+
+  {
+      "question": "How long does an account remain locked?",
+      "golden_answer": "30 minutes.",
+      "expected_evidence": [
+          "The lockout duration is 30 minutes."
+      ]
+  },
+
+  {
+      "question": "How frequently must API keys be rotated?",
+      "golden_answer": "Every 90 days.",
+      "expected_evidence": [
+          "API keys must be rotated every 90 days."
+      ]
+  },
+
+  {
+      "question": "Where must API keys never be stored?",
+      "golden_answer": "In source code.",
+      "expected_evidence": [
+          "API keys must never be stored in source code."
+      ]
+  },
+
+  {
+      "question": "How quickly must critical vulnerabilities be remediated?",
+      "golden_answer": "Within 7 days.",
+      "expected_evidence": [
+          "Critical vulnerabilities must be remediated within 7 days."
+      ]
+  },
+
+  {
+      "question": "How long must security logs be retained?",
+      "golden_answer": "180 days.",
+      "expected_evidence": [
+          "Security logs must be retained for 180 days."
+      ]
+  },
+
+
+
+
+  {
+      "question": "What are the corporate password requirements?",
+      "golden_answer":
+          "Passwords must contain at least 14 characters and must not be reused across corporate systems.",
+      "expected_evidence": [
+          "Passwords must contain at least 14 characters.",
+          "Passwords must not be reused across corporate systems."
+      ]
+  },
+
+  {
+      "question": "What happens after repeated failed login attempts?",
+      "golden_answer":
+          "The account is locked after 5 consecutive failed login attempts, and the lockout lasts 30 minutes.",
+      "expected_evidence": [
+          "A user account is locked after 5 consecutive failed login attempts.",
+          "The lockout duration is 30 minutes."
+      ]
+  },
+
+  {
+      "question": "How are API keys protected?",
+      "golden_answer":
+          "API keys must be rotated every 90 days and must never be stored in source code.",
+      "expected_evidence": [
+          "API keys must be rotated every 90 days.",
+          "API keys must never be stored in source code."
+      ]
+  },
+
+  {
+      "question": "How should sensitive customer data be protected?",
+      "golden_answer":
+          "Customer PII must not be written to application logs, and sensitive customer information must be encrypted at rest and in transit.",
+      "expected_evidence": [
+          "Customer PII must not be written to application logs.",
+          "Sensitive customer information must be encrypted at rest and in transit."
+      ]
+  },
+
+  {
+      "question": "What are the remediation timelines for critical and high-severity vulnerabilities?",
+      "golden_answer":
+          "Critical vulnerabilities must be remediated within 7 days and high-severity vulnerabilities within 30 days.",
+      "expected_evidence": [
+          "Critical vulnerabilities must be remediated within 7 days.",
+          "High-severity vulnerabilities must be remediated within 30 days."
+      ]
+  },
+
+  {
+      "question": "What are the logging requirements?",
+      "golden_answer":
+          "Authentication failures and privileged operations must be logged, and logs must be retained for 180 days.",
+      "expected_evidence": [
+          "Authentication failures and privileged operations must be logged.",
+          "Security logs must be retained for 180 days."
+      ]
+  },
+
+  {
+      "question": "What security controls apply to privileged or production access?",
+      "golden_answer":
+          "MFA is mandatory for production systems and privileged accounts, and production access requires approval from the engineering manager and security team.",
+      "expected_evidence": [
+          "MFA is mandatory for production systems and privileged accounts.",
+          "Production access must be approved by the engineering manager and security team."
+      ]
+  },
+
+  {
+      "question": "How are critical security problems handled?",
+      "golden_answer":
+          "Critical security incidents must be reported within 30 minutes, while critical vulnerabilities must be remediated within 7 days.",
+      "expected_evidence": [
+          "Critical security incidents must be reported within 30 minutes of detection.",
+          "Critical vulnerabilities must be remediated within 7 days."
+      ]
+  },
+
+
+ 
+  {
+      "question": "What controls protect access to sensitive production systems?",
+      "golden_answer":
+          "Production and privileged accounts require MFA, production access requires approval from the engineering manager and security team, and privileged operations must be logged.",
+      "expected_evidence": [
+          "MFA is mandatory for production systems and privileged accounts.",
+          "Production access must be approved by the engineering manager and security team.",
+          "Authentication failures and privileged operations must be logged."
+      ]
+  },
+
+  {
+      "question": "What controls help protect authentication and account access?",
+      "golden_answer":
+          "Passwords must contain at least 14 characters, accounts are locked after 5 consecutive failed login attempts, and MFA is mandatory for production systems and privileged accounts.",
+      "expected_evidence": [
+          "Passwords must contain at least 14 characters.",
+          "A user account is locked after 5 consecutive failed login attempts.",
+          "MFA is mandatory for production systems and privileged accounts."
+      ]
+  },
+
+  {
+      "question": "What controls protect customer information and security records?",
+      "golden_answer":
+          "Customer PII must not be written to application logs, sensitive customer information must be encrypted at rest and in transit, and security logs must be retained for 180 days.",
+      "expected_evidence": [
+          "Customer PII must not be written to application logs.",
+          "Sensitive customer information must be encrypted at rest and in transit.",
+          "Security logs must be retained for 180 days."
+      ]
+  },
+
+  {
+      "question": "What controls apply to API and application security?",
+      "golden_answer":
+          "API keys must be rotated every 90 days, must never be stored in source code, and high-severity vulnerabilities must be remediated within 30 days.",
+      "expected_evidence": [
+          "API keys must be rotated every 90 days.",
+          "API keys must never be stored in source code.",
+          "High-severity vulnerabilities must be remediated within 30 days."
+      ]
+  },
+
+
+
+
+  {
+      "question": "What controls reduce the risk of unauthorized access to production?",
+      "golden_answer":
+          "Production access is protected through MFA, explicit approval, and logging of privileged operations.",
+      "expected_evidence": [
+          "MFA is mandatory for production systems and privileged accounts.",
+          "Production access must be approved by the engineering manager and security team.",
+          "Authentication failures and privileged operations must be logged."
+      ]
+  },
+
+  {
+      "question": "How does the organization respond to serious security risks?",
+      "golden_answer":
+          "Critical incidents must be reported within 30 minutes, critical vulnerabilities remediated within 7 days, and high-severity vulnerabilities within 30 days.",
+      "expected_evidence": [
+          "Critical security incidents must be reported within 30 minutes of detection.",
+          "Critical vulnerabilities must be remediated within 7 days.",
+          "High-severity vulnerabilities must be remediated within 30 days."
+      ]
+  },
+
+  {
+      "question": "What controls protect credentials across passwords and API keys?",
+      "golden_answer":
+          "Passwords must be at least 14 characters and cannot be reused, while API keys must be rotated every 90 days and never stored in source code.",
+      "expected_evidence": [
+          "Passwords must contain at least 14 characters.",
+          "Passwords must not be reused across corporate systems.",
+          "API keys must be rotated every 90 days.",
+          "API keys must never be stored in source code."
+      ]
+  },
+
+  {
+      "question": "What controls exist for securing sensitive systems and customer information?",
+      "golden_answer":
+          "Production systems require MFA and approval, while customer PII must not be logged and sensitive customer data must be encrypted.",
+      "expected_evidence": [
+          "MFA is mandatory for production systems and privileged accounts.",
+          "Production access must be approved by the engineering manager and security team.",
+          "Customer PII must not be written to application logs.",
+          "Sensitive customer information must be encrypted at rest and in transit."
+      ]
+  }
+
+]

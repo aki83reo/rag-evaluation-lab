@@ -1,0 +1,37 @@
+SECURITY POLICY
+
+1. Authentication
+All users must authenticate using their corporate identity.
+
+2. Password Policy
+Passwords must contain at least 14 characters.
+Passwords must not be reused across corporate systems.
+
+3. Account Lockout
+A user account is locked after 5 consecutive failed login attempts.
+The lockout duration is 30 minutes.
+
+4. Multi-Factor Authentication
+MFA is mandatory for production systems and privileged accounts.
+
+5. Production Access
+Production access must be approved by the engineering manager and security team.
+
+6. API Security
+API keys must be rotated every 90 days.
+API keys must never be stored in source code.
+
+7. Customer Data
+Customer PII must not be written to application logs.
+Sensitive customer information must be encrypted at rest and in transit.
+
+8. Incident Response
+Critical security incidents must be reported within 30 minutes of detection.
+
+9. Vulnerability Management
+Critical vulnerabilities must be remediated within 7 days.
+High-severity vulnerabilities must be remediated within 30 days.
+
+10. Logging
+Authentication failures and privileged operations must be logged.
+Security logs must be retained for 180 days.
