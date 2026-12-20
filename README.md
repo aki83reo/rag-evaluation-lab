@@ -244,3 +244,10 @@ python main.py
 ```
 
 The full evaluation retrieves locally, then makes one generation call and one judge call per question per version (24 questions × 5 versions × 2 LLM calls).
+
+
+## Work with me
+
+Building an AI agent with MCP tools? I offer 1:1 AI security reviews and Agentic AI mentoring on weekends (IST):
+
+**[Book a session on Topmate](https://topmate.io/ashis_deb)** — agent threat modelling, MCP tool permissions, prompt-injection defence, and GenAI/AI-security interview prep.
